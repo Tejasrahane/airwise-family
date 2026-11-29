@@ -1,0 +1,86 @@
+import type { City } from '../types';
+
+export const CURATED_CITIES: City[] = [
+  {
+    id: 'in-delhi',
+    name: 'Delhi',
+    admin1: 'Delhi',
+    country: 'India',
+    latitude: 28.6139,
+    longitude: 77.209,
+  },
+  {
+    id: 'in-mumbai',
+    name: 'Mumbai',
+    admin1: 'Maharashtra',
+    country: 'India',
+    latitude: 19.076,
+    longitude: 72.8777,
+  },
+  {
+    id: 'in-bengaluru',
+    name: 'Bengaluru',
+    admin1: 'Karnataka',
+    country: 'India',
+    latitude: 12.9716,
+    longitude: 77.5946,
+  },
+  {
+    id: 'in-kolkata',
+    name: 'Kolkata',
+    admin1: 'West Bengal',
+    country: 'India',
+    latitude: 22.5726,
+    longitude: 88.3639,
+  },
+  {
+    id: 'in-chennai',
+    name: 'Chennai',
+    admin1: 'Tamil Nadu',
+    country: 'India',
+    latitude: 13.0827,
+    longitude: 80.2707,
+  },
+  {
+    id: 'in-hyderabad',
+    name: 'Hyderabad',
+    admin1: 'Telangana',
+    country: 'India',
+    latitude: 17.385,
+    longitude: 78.4867,
+  },
+  {
+    id: 'in-pune',
+    name: 'Pune',
+    admin1: 'Maharashtra',
+    country: 'India',
+    latitude: 18.5204,
+    longitude: 73.8567,
+  },
+  {
+    id: 'in-ahmedabad',
+    name: 'Ahmedabad',
+    admin1: 'Gujarat',
+    country: 'India',
+    latitude: 23.0225,
+    longitude: 72.5714,
+  },
+  {
+    id: 'in-jaipur',
+    name: 'Jaipur',
+    admin1: 'Rajasthan',
+    country: 'India',
+    latitude: 26.9124,
+    longitude: 75.7873,
+  },
+  {
+    id: 'in-lucknow',
+    name: 'Lucknow',
+    admin1: 'Uttar Pradesh',
+    country: 'India',
+    latitude: 26.8467,
+    longitude: 80.9462,
+  },
+];
+
+export const DEFAULT_CITY: City = CURATED_CITIES[0];
