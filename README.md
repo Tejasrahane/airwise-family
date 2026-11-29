@@ -135,6 +135,10 @@ The production app is deployed as a public static site with no login requirement
 
 **https://airwise-family-8wmxw7k864b.qoder.website/**
 
+- **Public repository:** https://github.com/Tejasrahane/airwise-family
+- **Demo video:** https://github.com/Tejasrahane/airwise-family/releases/download/demo-v1/airwise-demo.mp4
+- **LinkedIn project post:** https://lnkd.in/p/gVxxsN5b
+
 ## Static deployment
 
 ### Vercel
@@ -157,8 +161,8 @@ The current single-page app uses anchor navigation, so neither host needs backen
 
 ## Submission checklist
 
-- [ ] The live URL loads without requiring a login.
-- [ ] The repository is accessible to reviewers.
+- [x] The live URL loads without requiring a login.
+- [x] The repository is accessible to reviewers.
 - [x] This README explains how to install, run, test, build, and deploy the project.
 - [x] Run `npm test` and `npm run build` and confirm both pass.
 - [x] Verify the representative fallback label and live-data retry.
