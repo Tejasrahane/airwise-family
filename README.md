@@ -131,10 +131,11 @@ npm run build
 
 ## Live deployment
 
-The production app is deployed as a public static site with no login requirement:
+The production app is deployed as a public static site on Vercel with no login requirement:
 
-**https://airwise-family-8wmxw7k864b.qoder.website/**
+**https://airwise-family.vercel.app/**
 
+- **Previous public deployment:** https://airwise-family-8wmxw7k864b.qoder.website/
 - **Public repository:** https://github.com/Tejasrahane/airwise-family
 - **Demo video:** https://github.com/Tejasrahane/airwise-family/releases/download/demo-v1/airwise-demo.mp4
 - **LinkedIn project post:** https://lnkd.in/p/gVxxsN5b
